@@ -1,3 +1,4 @@
+# CI trigger: exercise full test suite (no functional change)
 from pulpcore.plugin import PulpPluginAppConfig
 
 
@@ -9,4 +10,3 @@ class PulpNugetPluginAppConfig(PulpPluginAppConfig):
     version = "0.0.0.dev"
     python_package_name = "pulp_nuget"
     domain_compatible = True
-# CI trigger: exercise full test suite (no functional change)
